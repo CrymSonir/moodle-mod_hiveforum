@@ -1,0 +1,57 @@
+name: ✨ Feature request
+description: Suggest an idea or an improvement for Hiveforum
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your suggestion!
+        Please keep in mind that this plugin is developed in my spare time: I can't promise that new features will be added. Pull requests are very welcome, and you're free to fork the project if you need something faster or more specific.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the existing issues and the [README](../blob/main/README.md) ("Ideas for the future") and this hasn't been suggested yet
+          required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Is your feature request related to a problem?
+      description: A clear description of the problem or the need behind your request.
+      placeholder: "I'm always frustrated when…"
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Describe the solution you'd like
+      description: What should the plugin do? Mockups or examples are welcome.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you've considered
+      description: Any workaround or alternative solution you've thought about.
+
+  - type: dropdown
+    id: contribution
+    attributes:
+      label: Would you be willing to contribute this?
+      options:
+        - "No, I'm just suggesting the idea"
+        - "Yes, I could open a pull request"
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Anything else that might help (use case, type of course, number of users, etc.).

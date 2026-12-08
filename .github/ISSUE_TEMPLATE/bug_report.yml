@@ -1,0 +1,106 @@
+name: 🐛 Bug report
+description: Something doesn't work as expected in Hiveforum
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug!
+        Please note that this plugin is developed in my spare time and maintained on a best-effort basis, so I can't guarantee a fix or a response time. The more details you give, the easier it is for me to help.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the existing issues and this bug hasn't been reported yet
+          required: true
+        - label: I'm using Moodle 5.3 or later, as required by the plugin
+          required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: A clear and concise description of what the bug is.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can I reproduce the problem?
+      placeholder: |
+        1. Go to '...'
+        2. Click on '...'
+        3. See the error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead? Screenshots are welcome.
+    validations:
+      required: true
+
+  - type: input
+    id: moodle-version
+    attributes:
+      label: Moodle version
+      placeholder: "e.g. 5.3 (Build: 20261005)"
+    validations:
+      required: true
+
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Hiveforum version
+      description: Visible in *Site administration > Plugins > Plugins overview*, or in `version.php`.
+      placeholder: "e.g. 0.2.0"
+    validations:
+      required: true
+
+  - type: input
+    id: php-version
+    attributes:
+      label: PHP version and database
+      placeholder: "e.g. PHP 8.3, PostgreSQL 16"
+
+  - type: input
+    id: theme
+    attributes:
+      label: Theme
+      placeholder: "e.g. Boost, Boost Union, custom theme…"
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and OS
+      placeholder: "e.g. Firefox 140 on Ubuntu 24.04"
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and console output
+      description: |
+        Any relevant PHP error, Moodle debug message, or browser console error (F12 > Console).
+        Enabling debugging (*Site administration > Development > Debugging*) can help.
+      render: shell
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Anything else that might help (group mode, subscription mode, user role, etc.).
