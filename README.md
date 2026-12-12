@@ -5,6 +5,14 @@
 > that new features will be added, or that it will be maintained in the long run. Bug reports and
 > pull requests are always welcome, but please be patient, and feel free to fork the project if you
 > need something faster or more specific. Thanks for understanding! 🙂
+>
+> ☕ Enjoying my plugins?
+>
+> If you'd like to support my work, feel free to visit my Ko-fi page and buy me a coffee!
+>
+> Every contribution is greatly appreciated. Thank you for your support! ❤️
+> 
+> [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Y7P72C1WWC)
 
 A discussion forum designed for engagement: reactions, questions with an accepted answer, tags,
 unread tracking, discussion subscriptions with notifications, and weekly contribution streaks.
